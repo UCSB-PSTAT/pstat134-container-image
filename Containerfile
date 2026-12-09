@@ -33,6 +33,7 @@ RUN mamba install -y -c conda-forge \
     otter-grader \
     pandas \
     pkg-config \
+    r-fftwtools \
     r-leaflet \
     scikit-learn \
     scipy \
