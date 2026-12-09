@@ -25,6 +25,7 @@ RUN apt-get update && \
 RUN mamba install -y -c conda-forge \
     altair \
     beautifulsoup4 \
+    gensim \
     jupyter-cache \
     jupyterlab_rise \
     keras \
@@ -48,7 +49,6 @@ RUN python3 -m pip install --no-cache-dir \
     csvkit \
     faiss-cpu \
     folium \
-    gensim \
     geopandas \
     httpx \
     implicit \
