@@ -9,6 +9,7 @@ RUN apt-get update && \
     bsdmainutils \
     libbz2-dev \
     libcurl4-openssl-dev \
+    libmagick++-dev \
     libssl-dev \
     libxml2-dev \
     libxt-dev \
@@ -54,7 +55,6 @@ RUN python3 -m pip install --no-cache-dir \
     httpx \
     implicit \
     jupyterlab-quarto \
-    libmagick++-dev \
     lxml \
     matplotlib \
     nltk \
