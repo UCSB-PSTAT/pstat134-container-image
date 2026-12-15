@@ -54,6 +54,7 @@ RUN python3 -m pip install --no-cache-dir \
     httpx \
     implicit \
     jupyterlab-quarto \
+    libmagick++-dev \
     lxml \
     matplotlib \
     nltk \
