@@ -37,6 +37,7 @@ RUN mamba install -y -c conda-forge \
     r-fftwtools \
     r-leaflet \
     r-magick \
+    r-spotifyr \
     scikit-learn \
     scipy \
     udunits2 && \
@@ -93,7 +94,7 @@ RUN export PKG_CONFIG_PATH=/opt/conda/lib/pkgconfig:$PKG_CONFIG_PATH && \
     export PROJ_LIB=/opt/conda/share/proj && \
     Rscript -e "install.packages('BiocManager', repos='https://cloud.r-project.org/')" && \
     Rscript -e "BiocManager::install('EBImage', update=FALSE, ask=FALSE)" && \
-    Rscript -e "install.packages(c('caret', 'coop', 'curl', 'data.table', 'dplyr', 'ggplot2', 'glmnet', 'httr', 'httr2', 'imager', 'janitor', 'jsonlite', 'lubridate', 'keras', 'OpenImageR', 'plotly', 'purrr', 'quanteda', 'ranger', 'raster', 'readr', 'recommenderlab', 'recosystem', 'robotstxt', 'ROCR', 'RSelenium', 'rvest', 'scales',  'skimr', 'spacyr', 'spotifyr', 'stringr', 'tensorflow', 'reticulate', 'text', 'text2vec', 'textdata', 'tidymodels', 'tidyr', 'tidytext', 'tm', 'tokenizers', 'torch', 'wordcloud', 'xml2', 'xgboost', 'yardstick'), repos = 'https://cloud.r-project.org/', Ncpus = parallel::detectCores())" && \
+    Rscript -e "install.packages(c('caret', 'coop', 'curl', 'data.table', 'dplyr', 'ggplot2', 'glmnet', 'httr', 'httr2', 'imager', 'janitor', 'jsonlite', 'lubridate', 'keras', 'OpenImageR', 'plotly', 'purrr', 'quanteda', 'ranger', 'raster', 'readr', 'recommenderlab', 'recosystem', 'robotstxt', 'ROCR', 'RSelenium', 'rvest', 'scales',  'skimr', 'spacyr', 'stringr', 'tensorflow', 'reticulate', 'text', 'text2vec', 'textdata', 'tidymodels', 'tidyr', 'tidytext', 'tm', 'tokenizers', 'torch', 'wordcloud', 'xml2', 'xgboost', 'yardstick'), repos = 'https://cloud.r-project.org/', Ncpus = parallel::detectCores())" && \
     Rscript -e 'pak::pak("dmi3kno/polite")'
     # cheese :weary: https://github.com/dmi3kno/polite/issues/55
     # not on CRAN 12/4/2026
